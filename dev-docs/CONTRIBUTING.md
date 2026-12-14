@@ -28,8 +28,8 @@ the same 262-compiled classes. The generated-shape test runs on `test262` with
 
 The plugin's `settings.gradle.kts` overrides the shared catalog with formal `dev.brikk.house` coordinates from
 Maven Central: `brikk-sql-jvm`, `brikk-sql-metadata-jvm`, `brikk-sql-verify-api` and
-`brikk-sql-verify-trino` **1.0.1**; `brikk-sql-intellij-support` and test-only
-`brikk-sql-intellij-test-support` **1.0.1**, with the optional `brikk-sql-intellij-jdbc-support` **1.0.1**;
+`brikk-sql-verify-trino` **1.0.2**; `brikk-sql-intellij-support` and test-only
+`brikk-sql-intellij-test-support` **1.0.2**, with the optional `brikk-sql-intellij-jdbc-support` **1.0.2**;
 `brikk-engine-kotlin-intellij-support` **0.3.0**. There are no snapshot overrides or Maven Local
 substitutes. The ZIP embeds the runtime helpers, never test-support, so installation requires no
 Maven setup. Trino parser and JDBC are pinned to **484**. The vendored conventions are synced

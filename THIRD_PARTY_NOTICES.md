@@ -1,11 +1,11 @@
 # Third-party notices
 
-## Embedded Brikk SQL and IntelliJ support 1.0.1
+## Embedded Brikk SQL and IntelliJ support 1.0.2
 
-The plugin bundles `dev.brikk.house:brikk-sql-jvm:1.0.1`,
-`dev.brikk.house:brikk-sql-metadata-jvm:1.0.1`, `dev.brikk.house:brikk-sql-verify-api:1.0.1`,
-`dev.brikk.house:brikk-sql-verify-trino:1.0.1`, `dev.brikk.house:brikk-sql-intellij-support:1.0.1`,
-`dev.brikk.house:brikk-sql-intellij-jdbc-support:1.0.1`, and the separate Kotlin helper
+The plugin bundles `dev.brikk.house:brikk-sql-jvm:1.0.2`,
+`dev.brikk.house:brikk-sql-metadata-jvm:1.0.2`, `dev.brikk.house:brikk-sql-verify-api:1.0.2`,
+`dev.brikk.house:brikk-sql-verify-trino:1.0.2`, `dev.brikk.house:brikk-sql-intellij-support:1.0.2`,
+`dev.brikk.house:brikk-sql-intellij-jdbc-support:1.0.2`, and the separate Kotlin helper
 `dev.brikk.house:brikk-engine-kotlin-intellij-support:0.3.0`, Copyright Brikk / Sortdev SRL,
 under the Apache License 2.0. Exact versions are declared in settings.gradle.kts and
 the vendored version catalog, and checked in the final distribution. The IntelliJ helpers include their notices.
